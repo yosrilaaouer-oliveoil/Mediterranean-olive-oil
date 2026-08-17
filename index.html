@@ -1,117 +1,73 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mediterranean Olive Oil</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Family-grown extra virgin olive oil from Chraaf, Chorbane, Tunisia.">
+  <meta name="theme-color" content="#173b2c">
+  <title>Mediterranean Olive Oil — Family-grown in Tunisia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <div class="notice">Family-grown Extra Virgin Olive Oil from Chraaf, Chorbane, Tunisia</div>
+  <header>
+    <a class="brand" href="#top" aria-label="Mediterranean Olive Oil home"><span class="mark">❧</span><span>Mediterranean<br><b>Olive Oil</b></span></a>
+    <nav id="nav"><a href="#product">Product</a><a href="#origin">Our Origin</a><a href="#quality">Quality</a><a href="#contact">Contact</a></nav>
+    <div class="actions"><span>EN&nbsp; / &nbsp;FI</span><button class="cart-open">Cart <b data-count>0</b></button><button class="menu" aria-expanded="false">Menu</button></div>
+  </header>
 
-<header>
-    <nav class="container">
-        <h2 class="logo">🫒 Mediterranean Olive Oil</h2>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Four generations of family heritage</p>
+        <h1>Mediterranean tradition <em>in every drop.</em></h1>
+        <p class="lead">Extra virgin olive oil from our family groves in Chraaf, Chorbane, Tunisia — rooted in generations of olive growing and Mediterranean tradition.</p>
+        <div class="button-row"><a class="button gold" href="#product">Shop now</a><a class="story-link" href="#origin">Discover our family story →</a></div>
+        <div class="hero-meta"><span>Extra Virgin</span><span>1 Litre</span><span>Origin: Tunisia</span></div>
+      </div>
+      <div class="hero-art" aria-label="Mediterranean Extra Virgin Olive Oil bottle" role="img">
+        <div class="sun"></div><div class="branch left">❧</div><div class="branch right">❧</div>
+        <div class="bottle"><div class="cap"></div><div class="neck"></div><div class="glass"><div class="bottle-label"><span>❧</span><small>MEDITERRANEAN</small><strong>OLIVE OIL</strong><i>Extra Virgin</i><small>1 L • TUNISIA</small></div></div></div>
+      </div>
+      <div class="ribbon">Family heritage <i>•</i> Tunisia <i>•</i> Extra virgin <i>•</i> Mediterranean tradition</div>
+    </section>
 
-        <ul class="menu">
-            <li><a href="#about">About</a></li>
-            <li><a href="#products">Products</a></li>
-            <li><a href="#benefits">Benefits</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-</header>
-
-<section class="hero">
-    <div class="container hero-content">
-        <h1>Premium Mediterranean Olive Oil</h1>
-
-        <p>
-            Discover the rich taste and natural goodness of authentic Mediterranean olive oil,
-            carefully selected for quality, purity, and exceptional flavor.
-        </p>
-
-        <a href="#products" class="btn">Explore Products</a>
-    </div>
-</section>
-
-<section id="about" class="section">
-    <div class="container">
-        <h2>About Us</h2>
-
-        <p>
-            We are passionate about bringing premium Mediterranean olive oil directly to your table.
-            Our products are carefully chosen from trusted producers who value tradition,
-            sustainability, and exceptional quality.
-        </p>
-    </div>
-</section>
-
-<section id="products" class="section">
-    <div class="container">
-        <h2>Our Products</h2>
-
-        <div class="products">
-
-            <div class="card">
-                <h3>Extra Virgin Olive Oil</h3>
-                <p>Rich flavor with low acidity.</p>
-            </div>
-<div class="products">
-
-    <div class="card">
-        <img src="images/olive-oil-1000ml.jpg" alt="Extra Virgin Olive Oil 1000 ml">
-        <h3>Extra Virgin Olive Oil</h3>
-        <p>1000 ml</p>
-        <p><strong>€19.99</strong></p>
-        <a href="#contact" class="btn">Buy Now</a>
-    </div>
-
-    <div class="card">
-        <img src="images/olive-oil-3000ml.jpg" alt="Extra Virgin Olive Oil 3000 ml">
-        <h3>Extra Virgin Olive Oil</h3>
-        <p>3000 ml</p>
-        <p><strong>€54.99</strong></p>
-        <a href="#contact" class="btn">Buy Now</a>
-    </div>
-
-</div>
-
-</div>
-            
-
+    <section class="section product" id="product">
+      <div class="heading reveal"><p class="eyebrow">Our olive oil</p><h2>Extra Virgin <em>Olive Oil</em></h2><p>Chraaf, Chorbane, Tunisia</p></div>
+      <div class="product-grid">
+        <div class="product-visual reveal"><span class="stamp">Family<br>grown</span><div class="small-bottle"><div></div><p>Mediterranean<br><b>Olive Oil</b><small>Extra Virgin • 1 L</small></p></div></div>
+        <div class="product-info reveal">
+          <p class="intro">Tunisian extra virgin olive oil from our family olive-growing tradition. Ideal for salads, bread, cooking and everyday Mediterranean meals.</p>
+          <dl><div><dt>Size</dt><dd>1000 ml / 1 L</dd></div><div><dt>Origin</dt><dd>Tunisia</dd></div><div><dt>Type</dt><dd>Extra Virgin</dd></div><div><dt>Price</dt><dd>€20.00</dd></div></dl>
+          <label class="quantity-label">Quantity</label>
+          <div class="buy"><div class="quantity"><button data-minus aria-label="Decrease quantity">−</button><output data-quantity>1</output><button data-plus aria-label="Increase quantity">+</button></div><button class="button green" data-add>Add to cart</button></div>
+          <div class="payments"><span>Secure test checkout</span><b>VISA</b><b>Mastercard</b><b>MobilePay</b></div>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-<section id="benefits" class="section">
-    <div class="container">
-        <h2>Health Benefits</h2>
+    <section class="section heritage" id="origin">
+      <div class="heritage-copy reveal"><p class="eyebrow">Our family heritage</p><h2>Four generations of <em>olive tradition.</em></h2><p>Our family olive story began with our great-grandfather, who planted the first olive trees. Our grandfather continued the tradition and planted more than 100 additional trees. In 2015, our father planted more than 70 new trees, and in 2024 the next generation continued the work by planting about 52 more.</p><p>Today, our family olive groves cover approximately 14 hectares in the Chraaf and Chorbane area of Tunisia. These trees are more than a source of olive oil — they represent our family heritage, generations of work and a lasting connection to the land.</p></div>
+      <div class="facts reveal"><article><b>01</b><h3>Four generations</h3><p>A family olive-growing tradition passed from one generation to the next.</p></article><article><b>02</b><h3>About 14 hectares</h3><p>Family olive groves rooted in the Chraaf and Chorbane area of Tunisia.</p></article><article><b>03</b><h3>A living heritage</h3><p>New trees continue to be planted so the family tradition can grow into the future.</p></article></div>
+    </section>
 
-        <ul>
-            <li>✔ Rich in antioxidants</li>
-            <li>✔ Heart-healthy fats</li>
-            <li>✔ Natural Mediterranean quality</li>
-            <li>✔ Perfect for everyday cooking</li>
-        </ul>
-    </div>
-</section>
+    <section class="section quality" id="quality">
+      <div class="heading reveal"><p class="eyebrow">Simple and authentic</p><h2>Made for the <em>Mediterranean table.</em></h2><p>Tunisian extra virgin olive oil from our family groves.</p></div>
+      <div class="quality-grid reveal"><article><b>01</b><h3>Extra virgin</h3><p>Our store is focused on extra virgin olive oil.</p></article><article><b>02</b><h3>Tunisian origin</h3><p>A product identity rooted in Chraaf and Chorbane, Tunisia.</p></article><article><b>03</b><h3>Family heritage</h3><p>Our olive-growing story has been carried across four generations.</p></article><article><b>04</b><h3>Direct contact</h3><p>Customers can send an order request directly by email.</p></article></div>
+    </section>
 
-<section id="contact" class="section">
-    <div class="container">
-        <h2>Contact Us</h2>
+    <section class="section contact" id="contact">
+      <div class="reveal"><p class="eyebrow">Contact us</p><h2>Questions or <em>order enquiries?</em></h2><p>Contact Mediterranean Olive Oil and we will reply with availability, delivery and order information.</p><a href="mailto:ms.olive.oil@outlook.com">ms.olive.oil@outlook.com</a></div>
+      <form class="reveal" id="contact-form"><label>Name<input name="name" required autocomplete="name"></label><label>Email<input type="email" name="email" required autocomplete="email"></label><label>Message<textarea name="message" rows="4" required></textarea></label><button class="button gold">Prepare email</button><small>This opens your email application. The website does not store your message.</small></form>
+    </section>
+  </main>
 
-        <p>Email: info@example.com</p>
-        <p>Phone: +000 000 0000</p>
-    </div>
-</section>
+  <footer><div><a class="brand" href="#top"><span class="mark">❧</span><span>Mediterranean<br><b>Olive Oil</b></span></a><p>Family-grown Extra Virgin Olive Oil from Tunisia.</p></div><div class="footer-links"><b>Explore</b><a href="#product">Product</a><a href="#origin">Our Origin</a><a href="#quality">Quality</a><a href="#contact">Contact</a></div><a href="mailto:ms.olive.oil@outlook.com">ms.olive.oil@outlook.com</a><small>© 2026 Mediterranean Olive Oil. All rights reserved.</small></footer>
 
-<footer>
-    <p>© 2026 Mediterranean Olive Oil. All rights reserved.</p>
-</footer>
-
-<script src="script.js"></script>
-
+  <div class="backdrop"></div><aside class="cart" aria-hidden="true" aria-labelledby="cart-title"><div class="cart-head"><h2 id="cart-title">Your cart</h2><button class="cart-close" aria-label="Close cart">×</button></div><div class="cart-body" data-cart-body><p>Your cart is empty.</p></div><div class="total"><span>Total</span><strong data-total>€0.00</strong></div><a class="button gold checkout disabled" data-checkout href="https://buy.stripe.com/test_cNieVcdoFfW4dbt3T7cMM00">Pay securely</a><div class="checkout-methods"><b>Card</b><b>MobilePay</b><span>Powered by Stripe • Test mode</span></div><p class="fine-print">Stripe securely handles payment details. Delivery information is collected during checkout.</p></aside>
+  <script src="script.js"></script>
 </body>
 </html>
