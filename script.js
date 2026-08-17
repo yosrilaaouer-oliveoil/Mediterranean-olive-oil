@@ -1,3 +1,11 @@
-// Mediterranean Olive Oil Website
-
-console.log("Website loaded successfully!");
+const $=(s,p=document)=>p.querySelector(s), $$=(s,p=document)=>[...p.querySelectorAll(s)];
+let quantity=1, cartQuantity=0;
+const price=20, quantityOut=$('[data-quantity]'), count=$('[data-count]'), body=$('[data-cart-body]'), total=$('[data-total]'), checkout=$('[data-checkout]'), cart=$('.cart'), backdrop=$('.backdrop');
+function toggleCart(open){cart.classList.toggle('open',open);backdrop.classList.toggle('open',open);cart.setAttribute('aria-hidden',String(!open));document.body.classList.toggle('lock',open)}
+function renderCart(){count.textContent=cartQuantity;total.textContent=`€${(cartQuantity*price).toFixed(2)}`;checkout.classList.toggle('disabled',cartQuantity===0);body.innerHTML=cartQuantity?`<div class="cart-item"><div class="cart-thumb"></div><div><h3>Extra Virgin Olive Oil</h3><p>1 Litre · Tunisia · Qty ${cartQuantity}</p><strong>€${(cartQuantity*price).toFixed(2)}</strong></div><button class="remove">Remove</button></div>`:'<p>Your cart is empty.</p>';const remove=$('.remove');if(remove)remove.onclick=()=>{cartQuantity=0;renderCart()}}
+$('[data-minus]').onclick=()=>{quantity=Math.max(1,quantity-1);quantityOut.textContent=quantity};$('[data-plus]').onclick=()=>{quantity=Math.min(99,quantity+1);quantityOut.textContent=quantity};$('[data-add]').onclick=()=>{cartQuantity+=quantity;renderCart();toggleCart(true)};
+$('.cart-open').onclick=()=>toggleCart(true);$('.cart-close').onclick=()=>toggleCart(false);backdrop.onclick=()=>toggleCart(false);document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleCart(false)});
+checkout.onclick=e=>{if(cartQuantity===0)e.preventDefault()};
+const menu=$('.menu'),nav=$('#nav');menu.onclick=()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))};$$('#nav a').forEach(a=>a.onclick=()=>nav.classList.remove('open'));
+$('#contact-form').onsubmit=e=>{e.preventDefault();const d=new FormData(e.currentTarget),subject=encodeURIComponent('Website enquiry from '+d.get('name')),message=encodeURIComponent(`Name: ${d.get('name')}\nEmail: ${d.get('email')}\n\n${d.get('message')}`);location.href=`mailto:ms.olive.oil@outlook.com?subject=${subject}&body=${message}`};
+const observer=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.1});$$('.reveal').forEach(el=>observer.observe(el));renderCart();
